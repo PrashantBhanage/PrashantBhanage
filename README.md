@@ -2,9 +2,9 @@
 
 Hi, I'm Prashant Bhanage, an MCA student and Java backend developer. I build with Spring Boot, MySQL and JWT.
 
-I contribute to Apache CloudStack, an open source cloud platform. I broke down a 530-line method that builds usage API responses into smaller helper methods, added unit tests with JUnit 5 and Mockito, and fixed issues raised in code review. I also prepared a backport for the 4.22 release branch. Both pull requests are open.
+I contribute to Apache CloudStack. My refactor of a 530-line usage API method into 18 helper methods, with JUnit 5 tests, is merged into main. I also fixed a CI workflow that could fail on pull requests from forks, which is merged too.
 
-My projects include Konvex, a real-time event correlation service, and EduBridge, a student and tutor matching platform. I'm now working on testing, API design and deployment, and I'm looking for a backend internship.
+My projects include Konvex, a real-time event correlation service, and EduBridge, a student and tutor matching platform. I'm looking for a backend internship.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=PrashantBhanage&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
