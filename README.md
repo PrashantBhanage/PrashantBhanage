@@ -1,10 +1,10 @@
-# About Me:
+## About Me
 
-Hi there, I'm **Prashant Bhanage**. I'm a Backend Development enthusiast and a Java engineer focused on building real-world, production-ready systems. I'm currently diving deep into Backend Engineering, Spring Boot, REST API Development, and Database Design through hands-on projects that solve real problems.
+Hi, I'm Prashant Bhanage, an MCA student and Java backend developer. I build with Spring Boot, MySQL and JWT.
 
-My goal is to become a skilled Backend Software Engineer while building clean, scalable, and secure applications from scratch. I work with **Java, Spring Boot, Spring Security, JWT, MySQL, and JDBC** for backend systems; **HTML, CSS, and JavaScript** for frontend basics; and **Git, GitHub, Linux, Docker, and Postman** for tooling and workflow. Currently sharpening my skills in advanced Spring Boot concepts, JWT-based authentication, REST API design, layered architecture, and real-world deployment practices.
+I contribute to Apache CloudStack, an open source cloud platform. I broke down a 530-line method that builds usage API responses into smaller helper methods, added unit tests with JUnit 5 and Mockito, and fixed issues raised in code review. I also prepared a backport for the 4.22 release branch. Both pull requests are open.
 
-My key interests include building secure backend systems, designing efficient database schemas, implementing role-based access control, and solving real-world engineering problems through clean modular code. At the moment, my primary focus is on strengthening backend fundamentals, understanding full-stack Java workflows, and expanding my technical depth alongside practical problem-solving.
+My projects include Konvex, a real-time event correlation service, and EduBridge, a student and tutor matching platform. I'm now working on testing, API design and deployment, and I'm looking for a backend internship.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=PrashantBhanage&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
